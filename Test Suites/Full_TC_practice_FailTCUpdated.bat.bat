@@ -1,0 +1,1 @@
+katalon -noSplash  -runMode=console -projectPath="C:\Users\smartosc\Katalon Studio\Practice\Practice.prj" -retry=0 -testSuitePath="Test Suites/Full_TC_practice_20260714_135743" -executionProfile="default" -browserType="Edge_chromium"
